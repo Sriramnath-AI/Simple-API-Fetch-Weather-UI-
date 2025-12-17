@@ -22,7 +22,7 @@ function App() {
   return (
     <div className="app-container todo-container">
       <header className="todo-header">
-        <h1>React Day 8 Project</h1>
+        <h1>todo app</h1>
         <p className="muted">Simple Todo App — learn React state with hooks</p>
       </header>
 
